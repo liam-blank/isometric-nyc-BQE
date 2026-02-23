@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(uv run ruff check:*)",
+      "Bash(python -m ruff check:*)",
+      "Bash(ruff check:*)",
+      "Bash(uv run python:*)",
+      "Bash(pip install:*)",
+      "Bash(python:*)",
+      "Bash(pip uninstall:*)",
+      "Bash(oxen config:*)"
+    ]
+  }
+}
